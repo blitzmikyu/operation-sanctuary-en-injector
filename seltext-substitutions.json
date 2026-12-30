@@ -1,0 +1,1507 @@
+[
+ {
+  "line": 13343,
+  "var": "$sel_text1",
+  "en": "Too much hassle--ask Mikoto to join Astronomy Club"
+ },
+ {
+  "line": 13344,
+  "var": "$sel_text2",
+  "en": "If nothing clicks, I'll give her the full tour"
+ },
+ {
+  "line": 14527,
+  "var": "$sel_text1",
+  "en": "I'll keep Mikoto company in remedial class"
+ },
+ {
+  "line": 14528,
+  "var": "$sel_text2",
+  "en": "I'm in the Gardening Club until Mikoto gets back"
+ },
+ {
+  "line": 15637,
+  "var": "$sel_text1",
+  "en": "No, my plans with Mikoto come first"
+ },
+ {
+  "line": 15638,
+  "var": "$sel_text2",
+  "en": "On second thought, that's more my speed"
+ },
+ {
+  "line": 17267,
+  "var": "$sel_text1",
+  "en": "I'll watch them and help if I get the chance"
+ },
+ {
+  "line": 17268,
+  "var": "$sel_text2",
+  "en": "I'd better stay out of their way"
+ },
+ {
+  "line": 17497,
+  "var": "$sel_text1",
+  "en": "I'll go see what those two are up to"
+ },
+ {
+  "line": 17498,
+  "var": "$sel_text2",
+  "en": "I need to finish the shopping first"
+ },
+ {
+  "line": 17642,
+  "var": "$sel_text1",
+  "en": "I'll go see what those two are up to"
+ },
+ {
+  "line": 17643,
+  "var": "$sel_text2",
+  "en": "I should get to the dorm first"
+ },
+ {
+  "line": 18630,
+  "var": "$sel_text1",
+  "en": "Praise Matsuri's hard work"
+ },
+ {
+  "line": 18631,
+  "var": "$sel_text2",
+  "en": "Thank Honami for all her work"
+ },
+ {
+  "line": 19035,
+  "var": "$sel_text1",
+  "en": "Ask Mikoto"
+ },
+ {
+  "line": 19036,
+  "var": "$sel_text2",
+  "en": "Ask Chihiro"
+ },
+ {
+  "line": 19037,
+  "var": "$sel_text3",
+  "en": "Look for her myself"
+ },
+ {
+  "line": 19517,
+  "var": "$sel_text1",
+  "en": "Give in and get up"
+ },
+ {
+  "line": 19518,
+  "var": "$sel_text2",
+  "en": "Keep resisting"
+ },
+ {
+  "line": 19821,
+  "var": "$sel_text1",
+  "en": "It's nice that I'm late less often"
+ },
+ {
+  "line": 19822,
+  "var": "$sel_text2",
+  "en": "We just happen to walk together"
+ },
+ {
+  "line": 20573,
+  "var": "$sel_text1",
+  "en": "She knew I'd have to bike and didn't wake me"
+ },
+ {
+  "line": 20574,
+  "var": "$sel_text2",
+  "en": "She's just my childhood friend"
+ },
+ {
+  "line": 21411,
+  "var": "$sel_text1",
+  "en": "Why not let people say what they want?"
+ },
+ {
+  "line": 21412,
+  "var": "$sel_text2",
+  "en": "Hm. You've got a point"
+ },
+ {
+  "line": 22171,
+  "var": "$sel_text1",
+  "en": "Give the transfer student the bigger piece"
+ },
+ {
+  "line": 22172,
+  "var": "$sel_text2",
+  "en": "Give my childhood friend the bigger piece"
+ },
+ {
+  "line": 22173,
+  "var": "$sel_text3",
+  "en": "I'll buy it for myself"
+ },
+ {
+  "line": 22815,
+  "var": "$sel_text1",
+  "en": "Good luck this afternoon, both of you"
+ },
+ {
+  "line": 22816,
+  "var": "$sel_text2",
+  "en": "Matsuri, at least stay awake this afternoon"
+ },
+ {
+  "line": 22817,
+  "var": "$sel_text3",
+  "en": "Good luck, Chihiro"
+ },
+ {
+  "line": 23261,
+  "var": "$sel_text1",
+  "en": "Head straight home"
+ },
+ {
+  "line": 23262,
+  "var": "$sel_text2",
+  "en": "Watch them clean for a bit"
+ },
+ {
+  "line": 23263,
+  "var": "$sel_text3",
+  "en": "Head to the cafeteria"
+ },
+ {
+  "line": 23365,
+  "var": "$sel_text1",
+  "en": "Treat me again sometime"
+ },
+ {
+  "line": 23366,
+  "var": "$sel_text2",
+  "en": "Your future husband will be a lucky man"
+ },
+ {
+  "line": 23367,
+  "var": "$sel_text3",
+  "en": "I want Matsuri to follow your example"
+ },
+ {
+  "line": 24134,
+  "var": "$sel_text1",
+  "en": "I was thinking how beautiful your skin is"
+ },
+ {
+  "line": 24135,
+  "var": "$sel_text2",
+  "en": "I was wondering what you were thinking about"
+ },
+ {
+  "line": 24568,
+  "var": "$sel_text1",
+  "en": "Of course I'll scrub up extra well"
+ },
+ {
+  "line": 24569,
+  "var": "$sel_text2",
+  "en": "I bathe even when there's no physical exam"
+ },
+ {
+  "line": 25144,
+  "var": "$sel_text1",
+  "en": "Should we talk it over now?"
+ },
+ {
+  "line": 25145,
+  "var": "$sel_text2",
+  "en": "It'll work itself out"
+ },
+ {
+  "line": 25482,
+  "var": "$sel_text1",
+  "en": "I'll take you up on that"
+ },
+ {
+  "line": 25483,
+  "var": "$sel_text2",
+  "en": "I'll walk anyway"
+ },
+ {
+  "line": 25484,
+  "var": "$sel_text3",
+  "en": "Try riding double"
+ },
+ {
+  "line": 26188,
+  "var": "$sel_text1",
+  "en": "Sure, I'll pick up groceries on the way home"
+ },
+ {
+  "line": 26189,
+  "var": "$sel_text2",
+  "en": "Wait for Matsuri to finish work"
+ },
+ {
+  "line": 26412,
+  "var": "$sel_text1",
+  "en": "Go check on her"
+ },
+ {
+  "line": 26413,
+  "var": "$sel_text2",
+  "en": "I have shopping to do, so I'm heading home"
+ },
+ {
+  "line": 28584,
+  "var": "$sel_text1",
+  "en": "Let her do what she wants"
+ },
+ {
+  "line": 28585,
+  "var": "$sel_text2",
+  "en": "It's bad for your health"
+ },
+ {
+  "line": 29086,
+  "var": "$sel_text1",
+  "en": "Sure, being overweight isn't great"
+ },
+ {
+  "line": 29087,
+  "var": "$sel_text2",
+  "en": "Character is what counts, right?"
+ },
+ {
+  "line": 29088,
+  "var": "$sel_text3",
+  "en": "The healthy ones win in the end"
+ },
+ {
+  "line": 29788,
+  "var": "$sel_text1",
+  "en": "Please don't stare so much"
+ },
+ {
+  "line": 29789,
+  "var": "$sel_text2",
+  "en": "So, how do you like my body?"
+ },
+ {
+  "line": 30050,
+  "var": "$sel_text1",
+  "en": "Change quickly and head back to class"
+ },
+ {
+  "line": 30051,
+  "var": "$sel_text2",
+  "en": "Take my time changing"
+ },
+ {
+  "line": 30052,
+  "var": "$sel_text3",
+  "en": "Go to the cafeteria"
+ },
+ {
+  "line": 30072,
+  "var": "$sel_text1",
+  "en": "Change quickly and head back to class"
+ },
+ {
+  "line": 30073,
+  "var": "$sel_text2",
+  "en": "Take my time changing"
+ },
+ {
+  "line": 30457,
+  "var": "$sel_text1",
+  "en": "It'll be too late once someone gets hurt!"
+ },
+ {
+  "line": 30458,
+  "var": "$sel_text2",
+  "en": "It's not like that!"
+ },
+ {
+  "line": 31104,
+  "var": "$sel_text1",
+  "en": "It was nothing"
+ },
+ {
+  "line": 31105,
+  "var": "$sel_text2",
+  "en": "You can ask me anytime"
+ },
+ {
+  "line": 31106,
+  "var": "$sel_text3",
+  "en": "On days like today, Matsuri will get you hurt"
+ },
+ {
+  "line": 31475,
+  "var": "$sel_text1",
+  "en": "Oh, it was nothing"
+ },
+ {
+  "line": 31476,
+  "var": "$sel_text2",
+  "en": "A little gratitude, please"
+ },
+ {
+  "line": 31760,
+  "var": "$sel_text1",
+  "en": "Size doesn't matter"
+ },
+ {
+  "line": 31761,
+  "var": "$sel_text2",
+  "en": "Knowing the exact numbers wouldn't thrill me"
+ },
+ {
+  "line": 32471,
+  "var": "$sel_text1",
+  "en": "Fight it to the bitter end"
+ },
+ {
+  "line": 32472,
+  "var": "$sel_text2",
+  "en": "Surrender without a fight"
+ },
+ {
+  "line": 33074,
+  "var": "$sel_text1",
+  "en": "Turn her down because of Astronomy Club activities"
+ },
+ {
+  "line": 33075,
+  "var": "$sel_text2",
+  "en": "Help Chihiro"
+ },
+ {
+  "line": 33867,
+  "var": "$sel_text1",
+  "en": "Eat alone"
+ },
+ {
+  "line": 33868,
+  "var": "$sel_text2",
+  "en": "Eat with Matsuri"
+ },
+ {
+  "line": 34835,
+  "var": "$sel_text1",
+  "en": "Go home with Chihiro"
+ },
+ {
+  "line": 34836,
+  "var": "$sel_text2",
+  "en": "Have tea in the nurse's office"
+ },
+ {
+  "line": 35226,
+  "var": "$sel_text1",
+  "en": "That sounds just like you"
+ },
+ {
+  "line": 35227,
+  "var": "$sel_text2",
+  "en": "That's unexpected"
+ },
+ {
+  "line": 35515,
+  "var": "$sel_text1",
+  "en": "Definitely a cultural club"
+ },
+ {
+  "line": 35516,
+  "var": "$sel_text2",
+  "en": "A sports club, surprisingly"
+ },
+ {
+  "line": 35854,
+  "var": "$sel_text1",
+  "en": "Whenever you're free is fine"
+ },
+ {
+  "line": 35855,
+  "var": "$sel_text2",
+  "en": "I'll be looking forward to it"
+ },
+ {
+  "line": 36056,
+  "var": "$sel_text1",
+  "en": "You sure are energetic this morning"
+ },
+ {
+  "line": 36057,
+  "var": "$sel_text2",
+  "en": "Do that somewhere else"
+ },
+ {
+  "line": 36658,
+  "var": "$sel_text1",
+  "en": "Take care of Matsuri for me"
+ },
+ {
+  "line": 36659,
+  "var": "$sel_text2",
+  "en": "Put Matsuri through her paces"
+ },
+ {
+  "line": 37198,
+  "var": "$sel_text1",
+  "en": "We're seatmates, after all"
+ },
+ {
+  "line": 37199,
+  "var": "$sel_text2",
+  "en": "Yeah, you can thank me"
+ },
+ {
+  "line": 37315,
+  "var": "$sel_text1",
+  "en": "Taste-testing is my top priority"
+ },
+ {
+  "line": 37316,
+  "var": "$sel_text2",
+  "en": "Hmm, what should I do?"
+ },
+ {
+  "line": 37378,
+  "var": "$sel_text1",
+  "en": "Go with her to the faculty office"
+ },
+ {
+  "line": 37379,
+  "var": "$sel_text2",
+  "en": "Encourage her and see her off"
+ },
+ {
+  "line": 37610,
+  "var": "$sel_text1",
+  "en": "Go check on Chihiro"
+ },
+ {
+  "line": 37611,
+  "var": "$sel_text2",
+  "en": "Head to the cafeteria for now"
+ },
+ {
+  "line": 38129,
+  "var": "$sel_text1",
+  "en": "If I feel like it"
+ },
+ {
+  "line": 38130,
+  "var": "$sel_text2",
+  "en": "Ask me anytime"
+ },
+ {
+  "line": 38483,
+  "var": "$sel_text1",
+  "en": "Help her"
+ },
+ {
+  "line": 38484,
+  "var": "$sel_text2",
+  "en": "She should do it herself"
+ },
+ {
+  "line": 38769,
+  "var": "$sel_text1",
+  "en": "Sorry, but..."
+ },
+ {
+  "line": 38770,
+  "var": "$sel_text2",
+  "en": "About three, maybe"
+ },
+ {
+  "line": 38975,
+  "var": "$sel_text1",
+  "en": "I suppose I have no choice"
+ },
+ {
+  "line": 38976,
+  "var": "$sel_text2",
+  "en": "By all means, do it yourself"
+ },
+ {
+  "line": 40490,
+  "var": "$sel_text1",
+  "en": "It was my darling cousin's mistake"
+ },
+ {
+  "line": 40491,
+  "var": "$sel_text2",
+  "en": "Everyone does it once"
+ },
+ {
+  "line": 41200,
+  "var": "$sel_text1",
+  "en": "Say something before I go"
+ },
+ {
+  "line": 41201,
+  "var": "$sel_text2",
+  "en": "No point interrupting the two of them"
+ },
+ {
+  "line": 41654,
+  "var": "$sel_text1",
+  "en": "Leave them alone on their day off"
+ },
+ {
+  "line": 41655,
+  "var": "$sel_text2",
+  "en": "Go check on them"
+ },
+ {
+  "line": 41845,
+  "var": "$sel_text1",
+  "en": "You couldn't relax with a student along, right?"
+ },
+ {
+  "line": 41846,
+  "var": "$sel_text2",
+  "en": "I have plans this evening"
+ },
+ {
+  "line": 41847,
+  "var": "$sel_text3",
+  "en": "I wouldn't mind"
+ },
+ {
+  "line": 42420,
+  "var": "$sel_text1",
+  "en": "Browsing magazines"
+ },
+ {
+  "line": 42421,
+  "var": "$sel_text2",
+  "en": "I was out with my girlfriend"
+ },
+ {
+  "line": 43280,
+  "var": "$sel_text1",
+  "en": "You don't know how nasty she really is"
+ },
+ {
+  "line": 43281,
+  "var": "$sel_text2",
+  "en": "You may be right"
+ },
+ {
+  "line": 43585,
+  "var": "$sel_text1",
+  "en": "Let Matsuri iron them"
+ },
+ {
+  "line": 43586,
+  "var": "$sel_text2",
+  "en": "Iron them myself"
+ },
+ {
+  "line": 44573,
+  "var": "$sel_text1",
+  "en": "Sleep on the roof"
+ },
+ {
+  "line": 44574,
+  "var": "$sel_text2",
+  "en": "Go to the cafeteria"
+ },
+ {
+  "line": 44575,
+  "var": "$sel_text3",
+  "en": "Sleep in the nurse's office"
+ },
+ {
+  "line": 44660,
+  "var": "$sel_text1",
+  "en": "Take a leisurely nap"
+ },
+ {
+  "line": 44661,
+  "var": "$sel_text2",
+  "en": "Go with the two of them"
+ },
+ {
+  "line": 45131,
+  "var": "$sel_text1",
+  "en": "I'll help"
+ },
+ {
+  "line": 45132,
+  "var": "$sel_text2",
+  "en": "Good luck"
+ },
+ {
+  "line": 45237,
+  "var": "$sel_text1",
+  "en": "I'm working hard at the Astronomy Club"
+ },
+ {
+  "line": 45238,
+  "var": "$sel_text2",
+  "en": "That might not be a bad idea"
+ },
+ {
+  "line": 46864,
+  "var": "$sel_text1",
+  "en": "Go home with Honami"
+ },
+ {
+  "line": 46865,
+  "var": "$sel_text2",
+  "en": "Go to the cafeteria"
+ },
+ {
+  "line": 46939,
+  "var": "$sel_text1",
+  "en": "It's hard to talk if you're behind me"
+ },
+ {
+  "line": 46940,
+  "var": "$sel_text2",
+  "en": "It feels wrong, like I'm some big shot"
+ },
+ {
+  "line": 47513,
+  "var": "$sel_text1",
+  "en": "Try calling out to them"
+ },
+ {
+  "line": 47514,
+  "var": "$sel_text2",
+  "en": "Leave them be"
+ },
+ {
+  "line": 48213,
+  "var": "$sel_text1",
+  "en": "Go home with Mikoto"
+ },
+ {
+  "line": 48214,
+  "var": "$sel_text2",
+  "en": "Stay a while longer"
+ },
+ {
+  "line": 48393,
+  "var": "$sel_text1",
+  "en": "Apologize sincerely"
+ },
+ {
+  "line": 48394,
+  "var": "$sel_text2",
+  "en": "Butter up Ms. Nishina"
+ },
+ {
+  "line": 48747,
+  "var": "$sel_text1",
+  "en": "Go home with Koji"
+ },
+ {
+  "line": 48748,
+  "var": "$sel_text2",
+  "en": "Stick around a while longer"
+ },
+ {
+  "line": 49375,
+  "var": "$sel_text1",
+  "en": "Join her for dinner"
+ },
+ {
+  "line": 49376,
+  "var": "$sel_text2",
+  "en": "Dinner's waiting at home, so I'll pass"
+ },
+ {
+  "line": 49716,
+  "var": "$sel_text1",
+  "en": "A little Astronomy Club work"
+ },
+ {
+  "line": 49717,
+  "var": "$sel_text2",
+  "en": "I'm still looking for something to do"
+ },
+ {
+  "line": 50198,
+  "var": "$sel_text1",
+  "en": "Look a little longer"
+ },
+ {
+  "line": 50199,
+  "var": "$sel_text2",
+  "en": "There's always the nurse's office"
+ },
+ {
+  "line": 50220,
+  "var": "$sel_text1",
+  "en": "Join the two of them"
+ },
+ {
+  "line": 50221,
+  "var": "$sel_text2",
+  "en": "Look for a different seat"
+ },
+ {
+  "line": 50293,
+  "var": "$sel_text1",
+  "en": "Sit next to Matsuri"
+ },
+ {
+  "line": 50294,
+  "var": "$sel_text2",
+  "en": "Sit next to Chihiro"
+ },
+ {
+  "line": 51033,
+  "var": "$sel_text1",
+  "en": "Isn't cooking a necessary skill?"
+ },
+ {
+  "line": 51034,
+  "var": "$sel_text2",
+  "en": "I suppose you're right"
+ },
+ {
+  "line": 51035,
+  "var": "$sel_text3",
+  "en": "Homemade food has a certain romance"
+ },
+ {
+  "line": 51373,
+  "var": "$sel_text1",
+  "en": "If I feel like it"
+ },
+ {
+  "line": 51374,
+  "var": "$sel_text2",
+  "en": "Understood"
+ },
+ {
+  "line": 51953,
+  "var": "$sel_text1",
+  "en": "Head to the roof"
+ },
+ {
+  "line": 51954,
+  "var": "$sel_text2",
+  "en": "Don't go"
+ },
+ {
+  "line": 51972,
+  "var": "$sel_text1",
+  "en": "Go to the nurse's office"
+ },
+ {
+  "line": 51973,
+  "var": "$sel_text2",
+  "en": "Don't go"
+ },
+ {
+  "line": 52025,
+  "var": "$sel_text1",
+  "en": "Go home with Honami"
+ },
+ {
+  "line": 52026,
+  "var": "$sel_text2",
+  "en": "Go to the cafeteria"
+ },
+ {
+  "line": 52101,
+  "var": "$sel_text1",
+  "en": "No way you screamed"
+ },
+ {
+  "line": 52102,
+  "var": "$sel_text2",
+  "en": "So you did scream after all"
+ },
+ {
+  "line": 53677,
+  "var": "$sel_text1",
+  "en": "Call the clerk for her"
+ },
+ {
+  "line": 53678,
+  "var": "$sel_text2",
+  "en": "Leave it to Chihiro"
+ },
+ {
+  "line": 54716,
+  "var": "$sel_text1",
+  "en": "It was fun"
+ },
+ {
+  "line": 54717,
+  "var": "$sel_text2",
+  "en": "It was easy to follow"
+ },
+ {
+  "line": 54718,
+  "var": "$sel_text3",
+  "en": "It was rather lewd"
+ },
+ {
+  "line": 55808,
+  "var": "$sel_text1",
+  "en": "Wait for Honami"
+ },
+ {
+  "line": 55809,
+  "var": "$sel_text2",
+  "en": "Just get out of the faculty office"
+ },
+ {
+  "line": 55810,
+  "var": "$sel_text3",
+  "en": "Go to the nurse's office"
+ },
+ {
+  "line": 56190,
+  "var": "$sel_text1",
+  "en": "Head up to the roof"
+ },
+ {
+  "line": 56191,
+  "var": "$sel_text2",
+  "en": "Head to the cafeteria"
+ },
+ {
+  "line": 57844,
+  "var": "$sel_text1",
+  "en": "No way!"
+ },
+ {
+  "line": 57845,
+  "var": "$sel_text2",
+  "en": "Figures"
+ },
+ {
+  "line": 57959,
+  "var": "$sel_text1",
+  "en": "Don't tell me!"
+ },
+ {
+  "line": 57960,
+  "var": "$sel_text2",
+  "en": "I knew it"
+ },
+ {
+  "line": 60944,
+  "var": "$sel_text1",
+  "en": "Carry Mikoto"
+ },
+ {
+  "line": 60945,
+  "var": "$sel_text2",
+  "en": "Carry Chihiro"
+ },
+ {
+  "line": 60946,
+  "var": "$sel_text3",
+  "en": "Carry Matsuri"
+ },
+ {
+  "line": 61262,
+  "var": "$sel_text1",
+  "en": "Let's hang out again tomorrow"
+ },
+ {
+  "line": 61263,
+  "var": "$sel_text2",
+  "en": "..."
+ },
+ {
+  "line": 61597,
+  "var": "$sel_text1",
+  "en": "..."
+ },
+ {
+  "line": 61598,
+  "var": "$sel_text2",
+  "en": "We can hang out anytime"
+ },
+ {
+  "line": 61969,
+  "var": "$sel_text1",
+  "en": "Time sure flies"
+ },
+ {
+  "line": 61970,
+  "var": "$sel_text2",
+  "en": "I wonder how many more years they'll let me stay"
+ },
+ {
+  "line": 62736,
+  "var": "$sel_text1",
+  "en": "Call me if that happens"
+ },
+ {
+  "line": 62737,
+  "var": "$sel_text2",
+  "en": "Maybe time alone is important too"
+ },
+ {
+  "line": 65403,
+  "var": "$sel_text1",
+  "en": "Get the sleeping ones to their rooms first"
+ },
+ {
+  "line": 65404,
+  "var": "$sel_text2",
+  "en": "Yeah, let's sober up"
+ },
+ {
+  "line": 65839,
+  "var": "$sel_text1",
+  "en": "Let's hang out again tomorrow"
+ },
+ {
+  "line": 65840,
+  "var": "$sel_text2",
+  "en": "..."
+ },
+ {
+  "line": 66065,
+  "var": "$sel_text1",
+  "en": "Sometime, I guess"
+ },
+ {
+  "line": 66066,
+  "var": "$sel_text2",
+  "en": "Probably not tomorrow, though"
+ },
+ {
+  "line": 66696,
+  "var": "$sel_text1",
+  "en": "She may have a point"
+ },
+ {
+  "line": 66697,
+  "var": "$sel_text2",
+  "en": "Even if that's true, your taste in names..."
+ },
+ {
+  "line": 67724,
+  "var": "$sel_text1",
+  "en": "Sit next to Ms. Nonohara"
+ },
+ {
+  "line": 67725,
+  "var": "$sel_text2",
+  "en": "Sit next to Ms. Nishina"
+ },
+ {
+  "line": 67726,
+  "var": "$sel_text3",
+  "en": "Sit between them"
+ },
+ {
+  "line": 68132,
+  "var": "$sel_text1",
+  "en": "Someone cheerful and energetic"
+ },
+ {
+  "line": 68133,
+  "var": "$sel_text2",
+  "en": "Someone kind and dependable"
+ },
+ {
+  "line": 68134,
+  "var": "$sel_text3",
+  "en": "If I like them, nothing else matters"
+ },
+ {
+  "line": 73449,
+  "var": "$sel_text1",
+  "en": "Help her out"
+ },
+ {
+  "line": 73450,
+  "var": "$sel_text2",
+  "en": "Let her try on her own"
+ },
+ {
+  "line": 74498,
+  "var": "$sel_text1",
+  "en": "Help her"
+ },
+ {
+  "line": 74499,
+  "var": "$sel_text2",
+  "en": "I already have plans today"
+ },
+ {
+  "line": 74612,
+  "var": "$sel_text1",
+  "en": "Okay"
+ },
+ {
+  "line": 74613,
+  "var": "$sel_text2",
+  "en": "I can't today"
+ },
+ {
+  "line": 74679,
+  "var": "$sel_text1",
+  "en": "Go check on her"
+ },
+ {
+  "line": 74680,
+  "var": "$sel_text2",
+  "en": "Head to the cafeteria"
+ },
+ {
+  "line": 75425,
+  "var": "$sel_text1",
+  "en": "I don't want her getting mixed up with creeps"
+ },
+ {
+  "line": 75426,
+  "var": "$sel_text2",
+  "en": "Matsuri will manage in her own way"
+ },
+ {
+  "line": 75894,
+  "var": "$sel_text1",
+  "en": "Talk is cheap"
+ },
+ {
+  "line": 75895,
+  "var": "$sel_text2",
+  "en": "Just don't overdo it"
+ },
+ {
+  "line": 77000,
+  "var": "$sel_text1",
+  "en": "Trust my gut"
+ },
+ {
+  "line": 77001,
+  "var": "$sel_text2",
+  "en": "Ask Matsuri"
+ },
+ {
+  "line": 77874,
+  "var": "$sel_text1",
+  "en": "I want to go outside"
+ },
+ {
+  "line": 77875,
+  "var": "$sel_text2",
+  "en": "It's fine once in a while"
+ },
+ {
+  "line": 77876,
+  "var": "$sel_text3",
+  "en": "I like this kind of thing"
+ },
+ {
+  "line": 78630,
+  "var": "$sel_text1",
+  "en": "Go home with Honami"
+ },
+ {
+  "line": 78631,
+  "var": "$sel_text2",
+  "en": "Stay at school"
+ },
+ {
+  "line": 78678,
+  "var": "$sel_text1",
+  "en": "Head to the cafeteria first"
+ },
+ {
+  "line": 78679,
+  "var": "$sel_text2",
+  "en": "Study alone in the library"
+ },
+ {
+  "line": 79230,
+  "var": "$sel_text1",
+  "en": "Go check on her"
+ },
+ {
+  "line": 79231,
+  "var": "$sel_text2",
+  "en": "Head to the cafeteria"
+ },
+ {
+  "line": 88472,
+  "var": "$sel_text1",
+  "en": "Wait here patiently"
+ },
+ {
+  "line": 88473,
+  "var": "$sel_text2",
+  "en": "Go see the first-years"
+ },
+ {
+  "line": 88474,
+  "var": "$sel_text3",
+  "en": "Go check the first-aid station"
+ },
+ {
+  "line": 89260,
+  "var": "$sel_text1",
+  "en": "Cheer Mikoto on"
+ },
+ {
+  "line": 89261,
+  "var": "$sel_text2",
+  "en": "Cheer Honami on"
+ },
+ {
+  "line": 90029,
+  "var": "$sel_text1",
+  "en": "Sorry, Chihiro..."
+ },
+ {
+  "line": 90030,
+  "var": "$sel_text2",
+  "en": "Sorry, Matsuri..."
+ },
+ {
+  "line": 90419,
+  "var": "$sel_text1",
+  "en": "Have Ms. Nonohara treat it"
+ },
+ {
+  "line": 90420,
+  "var": "$sel_text2",
+  "en": "Have Ms. Nishina treat it"
+ },
+ {
+  "line": 90421,
+  "var": "$sel_text3",
+  "en": "Treat it myself"
+ },
+ {
+  "line": 92095,
+  "var": "$sel_text1",
+  "en": "Keep resisting"
+ },
+ {
+  "line": 92096,
+  "var": "$sel_text2",
+  "en": "Give up and get up"
+ },
+ {
+  "line": 92702,
+  "var": "$sel_text1",
+  "en": "I'll do it"
+ },
+ {
+  "line": 92703,
+  "var": "$sel_text2",
+  "en": "I won't do it"
+ },
+ {
+  "line": 92969,
+  "var": "$sel_text1",
+  "en": "Go to the cafeteria"
+ },
+ {
+  "line": 92970,
+  "var": "$sel_text2",
+  "en": "Go to the nurse's office"
+ },
+ {
+  "line": 94643,
+  "var": "$sel_text1",
+  "en": "I like Chihiro's by a hair"
+ },
+ {
+  "line": 94644,
+  "var": "$sel_text2",
+  "en": "I like Matsuri's by a hair"
+ },
+ {
+  "line": 94645,
+  "var": "$sel_text3",
+  "en": "It's a tie"
+ },
+ {
+  "line": 109270,
+  "var": "$sel_text1",
+  "en": "Pull her swimsuit down and bare her breasts"
+ },
+ {
+  "line": 109271,
+  "var": "$sel_text2",
+  "en": "Keep going like this"
+ },
+ {
+  "line": 141330,
+  "var": "$sel_text1",
+  "en": "Yeah, yeah, it looks good on you"
+ },
+ {
+  "line": 141331,
+  "var": "$sel_text2",
+  "en": "Our summer uniform is rough on flat-chested girls"
+ },
+ {
+  "line": 141803,
+  "var": "$sel_text1",
+  "en": "Tell Chihiro to leave it be"
+ },
+ {
+  "line": 141804,
+  "var": "$sel_text2",
+  "en": "Greet Matsuri with 'Yo, Mendel'"
+ },
+ {
+  "line": 142321,
+  "var": "$sel_text1",
+  "en": "Wait here for Matsuri to finish work"
+ },
+ {
+  "line": 142322,
+  "var": "$sel_text2",
+  "en": "Wait for Matsuri in the greenhouse with Chihiro"
+ },
+ {
+  "line": 143052,
+  "var": "$sel_text1",
+  "en": "Wait here for Matsuri to finish work"
+ },
+ {
+  "line": 143053,
+  "var": "$sel_text2",
+  "en": "Wait for Matsuri in the greenhouse with Chihiro"
+ },
+ {
+  "line": 143520,
+  "var": "$sel_text1",
+  "en": "Take a good, hard look"
+ },
+ {
+  "line": 143521,
+  "var": "$sel_text2",
+  "en": "Sneak a look"
+ },
+ {
+  "line": 143688,
+  "var": "$sel_text1",
+  "en": "I'll go meet her; you finish the cleaning"
+ },
+ {
+  "line": 143689,
+  "var": "$sel_text2",
+  "en": "I'll finish the cleaning; you go meet her"
+ },
+ {
+  "line": 144446,
+  "var": "$sel_text1",
+  "en": "Use drinks as an excuse to check on them"
+ },
+ {
+  "line": 144447,
+  "var": "$sel_text2",
+  "en": "Spying on them would be tacky"
+ },
+ {
+  "line": 145103,
+  "var": "$sel_text1",
+  "en": "I'll walk Chihiro back to the dorm"
+ },
+ {
+  "line": 145104,
+  "var": "$sel_text2",
+  "en": "Can I really leave this to Matsuri?"
+ },
+ {
+  "line": 145822,
+  "var": "$sel_text1",
+  "en": "Honami, could you go wake her up?"
+ },
+ {
+  "line": 145823,
+  "var": "$sel_text2",
+  "en": "Fine, I'll wake her myself"
+ },
+ {
+  "line": 146303,
+  "var": "$sel_text1",
+  "en": "If she's thought it through, I won't stop her"
+ },
+ {
+  "line": 146304,
+  "var": "$sel_text2",
+  "en": "If it affects her classes, I'll think about it"
+ },
+ {
+  "line": 146890,
+  "var": "$sel_text1",
+  "en": "Panic and make excuses"
+ },
+ {
+  "line": 146891,
+  "var": "$sel_text2",
+  "en": "Keep holding Chihiro up in silence"
+ },
+ {
+  "line": 147496,
+  "var": "$sel_text1",
+  "en": "Help clean up the terrace"
+ },
+ {
+  "line": 147497,
+  "var": "$sel_text2",
+  "en": "Help deal with the aphids"
+ },
+ {
+  "line": 192467,
+  "var": "$sel_text1",
+  "en": "Run to the cafeteria"
+ },
+ {
+  "line": 192468,
+  "var": "$sel_text2",
+  "en": "Tough it out"
+ },
+ {
+  "line": 192671,
+  "var": "$sel_text1",
+  "en": "Give up and go back to class"
+ },
+ {
+  "line": 192672,
+  "var": "$sel_text2",
+  "en": "Go to the cafeteria"
+ },
+ {
+  "line": 193003,
+  "var": "$sel_text1",
+  "en": "Give up and go back to class"
+ },
+ {
+  "line": 193004,
+  "var": "$sel_text2",
+  "en": "Endure it and keep eating"
+ },
+ {
+  "line": 193304,
+  "var": "$sel_text1",
+  "en": "Go to the nurse's office"
+ },
+ {
+  "line": 193305,
+  "var": "$sel_text2",
+  "en": "Don't go to the nurse's office"
+ },
+ {
+  "line": 193626,
+  "var": "$sel_text1",
+  "en": "Call out to her"
+ },
+ {
+  "line": 193627,
+  "var": "$sel_text2",
+  "en": "Leave her be"
+ },
+ {
+  "line": 194087,
+  "var": "$sel_text1",
+  "en": "Break the silence"
+ },
+ {
+  "line": 194088,
+  "var": "$sel_text2",
+  "en": "Stay silent"
+ },
+ {
+  "line": 194660,
+  "var": "$sel_text1",
+  "en": "Go home"
+ },
+ {
+  "line": 194661,
+  "var": "$sel_text2",
+  "en": "Wait for Ms. Nonohara"
+ },
+ {
+  "line": 194818,
+  "var": "$sel_text1",
+  "en": "I thought you'd be lonely with no one here"
+ },
+ {
+  "line": 194819,
+  "var": "$sel_text2",
+  "en": "I didn't have anything better to do"
+ },
+ {
+  "line": 195715,
+  "var": "$sel_text1",
+  "en": "Buy them for her"
+ },
+ {
+  "line": 195716,
+  "var": "$sel_text2",
+  "en": "No bulk-buying"
+ },
+ {
+  "line": 196083,
+  "var": "$sel_text1",
+  "en": "Best left as a dream"
+ },
+ {
+  "line": 196084,
+  "var": "$sel_text2",
+  "en": "Bulk-buying is a privilege reserved for adults"
+ },
+ {
+  "line": 196766,
+  "var": "$sel_text1",
+  "en": "Of course I've learned my lesson"
+ },
+ {
+  "line": 196767,
+  "var": "$sel_text2",
+  "en": "I'm past the age to stop just because I'm told..."
+ },
+ {
+  "line": 196964,
+  "var": "$sel_text1",
+  "en": "This size is fine too"
+ },
+ {
+  "line": 196965,
+  "var": "$sel_text2",
+  "en": "It has to be this size"
+ },
+ {
+  "line": 198125,
+  "var": "$sel_text1",
+  "en": "Take her to the nurse's office"
+ },
+ {
+  "line": 198126,
+  "var": "$sel_text2",
+  "en": "Call for help"
+ },
+ {
+  "line": 198935,
+  "var": "$sel_text1",
+  "en": "Tell the truth"
+ },
+ {
+  "line": 198936,
+  "var": "$sel_text2",
+  "en": "Make something up"
+ },
+ {
+  "line": 200172,
+  "var": "$sel_text1",
+  "en": "You seem like an only child"
+ },
+ {
+  "line": 200173,
+  "var": "$sel_text2",
+  "en": "I figured you had a younger sibling"
+ }
+]

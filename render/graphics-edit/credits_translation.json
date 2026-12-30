@@ -1,0 +1,504 @@
+{
+  "format": "operation-sanctuary-ending-credits-translation-v1",
+  "source_evidence": "Transcribed from ARC8 ed0101_01_03.jpg through ed0101_10_03.jpg and cross-checked against the PC staff/cast listings on the official August page, lists.sakura.ne.jp, vndb, and MobyGames. The same ten credit-card layouts recur with route-specific art and voice-cast ordering in ed0101 through ed0106.",
+  "romanization_notes": [
+    "The original staff roll appears to miswrite 天ヶ崎祐介 as 天ヶ崎祐一; the English card uses the project-locked correct character name Yuusuke Amagasaki.",
+    "No independent reading was found for 諏訪瀬央美. The card uses the probable reading Hiromi Suwase; this is documented here for later correction if primary evidence appears.",
+    "Pseudonyms and unit names use their established or phonetic romanizations rather than translating them semantically."
+  ],
+  "frames": {
+    "01": {
+      "source_lines": [
+        "シナリオ",
+        "榊原拓",
+        "内田ヒロユキ",
+        "安西秀明",
+        "原画",
+        "べっかんこう"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Scenario"
+        },
+        {
+          "type": "body",
+          "text": "Taku Sakakibara"
+        },
+        {
+          "type": "body",
+          "text": "Hiroyuki Uchida"
+        },
+        {
+          "type": "body",
+          "text": "Hideaki Anzai"
+        },
+        {
+          "type": "section"
+        },
+        {
+          "type": "heading",
+          "text": "Illustration"
+        },
+        {
+          "type": "body",
+          "text": "Bekkankou"
+        }
+      ]
+    },
+    "02": {
+      "source_lines": [
+        "CG統括",
+        "里見藤久",
+        "背景",
+        "阿舎利ん_16",
+        "ゆうろ",
+        "紀山聡"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "CG Director"
+        },
+        {
+          "type": "body",
+          "text": "Fujihisa Satomi"
+        },
+        {
+          "type": "section"
+        },
+        {
+          "type": "heading",
+          "text": "Backgrounds"
+        },
+        {
+          "type": "body",
+          "text": "Asharin_16"
+        },
+        {
+          "type": "body",
+          "text": "IURO"
+        },
+        {
+          "type": "body",
+          "text": "Satoshi Kiyama"
+        }
+      ]
+    },
+    "03": {
+      "source_lines": [
+        "オープニングテーマ",
+        "「divergent flow」",
+        "作詞・H/de",
+        "作曲・Hiroki",
+        "編曲・quad",
+        "歌・真優",
+        "プロモーションムービー制作",
+        "有限会社ドリームソフト",
+        "オープニングムービー制作",
+        "神月社",
+        "はなじろ（制作補助）"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Opening Theme"
+        },
+        {
+          "type": "body",
+          "text": "\"divergent flow\""
+        },
+        {
+          "type": "body",
+          "text": "Lyrics: H/de"
+        },
+        {
+          "type": "body",
+          "text": "Music: Hiroki"
+        },
+        {
+          "type": "body",
+          "text": "Arrangement: quad"
+        },
+        {
+          "type": "body",
+          "text": "Vocals: Mayu"
+        },
+        {
+          "type": "section"
+        },
+        {
+          "type": "heading",
+          "text": "Promotional Movie Production"
+        },
+        {
+          "type": "body",
+          "text": "Dream Soft Inc."
+        },
+        {
+          "type": "section"
+        },
+        {
+          "type": "heading",
+          "text": "Opening Movie Production"
+        },
+        {
+          "type": "body",
+          "text": "Yashiro Kanzuki"
+        },
+        {
+          "type": "body",
+          "text": "Hanajiro"
+        },
+        {
+          "type": "small",
+          "text": "(production assistance)"
+        }
+      ]
+    },
+    "04": {
+      "source_lines": [
+        "BGM制作",
+        "LOOP CUBE",
+        "ADVエンジン",
+        "高橋直樹",
+        "（NScripter）"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "BGM Production"
+        },
+        {
+          "type": "body",
+          "text": "LOOP CUBE"
+        },
+        {
+          "type": "section"
+        },
+        {
+          "type": "heading",
+          "text": "ADV Engine"
+        },
+        {
+          "type": "body",
+          "text": "Naoki Takahashi"
+        },
+        {
+          "type": "body",
+          "text": "(NScripter)"
+        }
+      ]
+    },
+    "06": {
+      "source_lines": [
+        "スクリプト",
+        "榊原拓",
+        "安西秀明",
+        "内田ヒロユキ",
+        "JB四谷",
+        "おちめき"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Script"
+        },
+        {
+          "type": "body",
+          "text": "Taku Sakakibara"
+        },
+        {
+          "type": "body",
+          "text": "Hideaki Anzai"
+        },
+        {
+          "type": "body",
+          "text": "Hiroyuki Uchida"
+        },
+        {
+          "type": "body",
+          "text": "JB Yotsuya"
+        },
+        {
+          "type": "body",
+          "text": "Ochimeki"
+        }
+      ]
+    },
+    "07": {
+      "source_lines": [
+        "CG協力",
+        "弥弛 / ひろにい /",
+        "ジョージ / 橘由宇 /",
+        "みさき智隆 / キヨジン /",
+        "かずぽん / きつぽん /",
+        "K.KNP / 矢上ヒカル /",
+        "真魅 / 矢塚若知太 /",
+        "みずはらさつき / 山本佐和子 /",
+        "後藤祐司 / 諏訪瀬央美 /",
+        "うぃんどみる",
+        "ねこねこソフト",
+        "有限会社ケロキュウ",
+        "株式会社シュピール",
+        "FC-G株式会社",
+        "ダタマフィルム"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "CG Assistance"
+        },
+        {
+          "type": "body",
+          "text": "Michi / Hironii"
+        },
+        {
+          "type": "body",
+          "text": "George / Yu Tachibana"
+        },
+        {
+          "type": "body",
+          "text": "Tomotaka Misaki / Kiyojin"
+        },
+        {
+          "type": "body",
+          "text": "Kazupon / Kitsupon"
+        },
+        {
+          "type": "body",
+          "text": "K.KNP / Hikaru Yagami"
+        },
+        {
+          "type": "body",
+          "text": "Mami / Wakachita Yazuka"
+        },
+        {
+          "type": "body",
+          "text": "Satsuki Mizuhara / Sawako Yamamoto"
+        },
+        {
+          "type": "body",
+          "text": "Yuji Goto / Hiromi Suwase"
+        },
+        {
+          "type": "body",
+          "text": "Windmill"
+        },
+        {
+          "type": "body",
+          "text": "Nekoneko Soft"
+        },
+        {
+          "type": "body",
+          "text": "Kero-Q"
+        },
+        {
+          "type": "body",
+          "text": "Spiel"
+        },
+        {
+          "type": "body",
+          "text": "FC-G"
+        },
+        {
+          "type": "body",
+          "text": "Datamu Film"
+        }
+      ]
+    },
+    "08": {
+      "source_lines": [
+        "ちびキャラアイコン制作",
+        "壬RYUZIN",
+        "HP担当",
+        "よもぎ"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Chibi Character Icons"
+        },
+        {
+          "type": "body",
+          "text": "Ryuzin Mizunoe"
+        },
+        {
+          "type": "section"
+        },
+        {
+          "type": "heading",
+          "text": "Website"
+        },
+        {
+          "type": "body",
+          "text": "Yomogi"
+        }
+      ]
+    },
+    "09": {
+      "source_lines": [
+        "制作統括",
+        "るね"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Production Director"
+        },
+        {
+          "type": "body",
+          "text": "Rune"
+        }
+      ]
+    },
+    "10": {
+      "source_lines": [
+        "制作・著作",
+        "AUGUST"
+      ],
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "Produced by"
+        }
+      ]
+    }
+  },
+  "artwork_sound_effects": {
+    "localized": [
+      {
+        "file": "ed0103_05_03.jpg",
+        "source": "ぷにゅぷにゅ",
+        "replacement": "SQUISH",
+        "basis": "standard squishing sound-effect rendering"
+      },
+      {
+        "file": "ed0105_05_03.jpg",
+        "source": "ごくごく",
+        "replacement": "GULP!",
+        "basis": "matches the script's established ごくごく -> Gulp, gulp rendering"
+      },
+      {
+        "file": "ed0101_05_02.jpg",
+        "source": "repeated ド",
+        "replacement": "RUMBLE",
+        "basis": "established script rendering of repeated ド as Rumble-rumble; aligned c01b donor retouch"
+      },
+      {
+        "file": "ed0101_05_03.jpg",
+        "source": "repeated ド",
+        "replacement": "RUMBLE",
+        "basis": "established script rendering of repeated ド as Rumble-rumble; aligned c01b donor retouch"
+      },
+      {
+        "file": "ed0101_10_02.jpg",
+        "source": "祝・卒業",
+        "replacement": "CONGRATS GRAD",
+        "basis": "graduation-celebration ribbon wording"
+      },
+      {
+        "file": "ed0101_10_03.jpg",
+        "source": "祝・卒業",
+        "replacement": "CONGRATS GRAD",
+        "basis": "graduation-celebration ribbon wording"
+      }
+    ],
+    "deferred": []
+  },
+  "voice_cast": {
+    "heading_source": "声の出演",
+    "heading": "Voice Cast",
+    "heroine_order_source": "Each route card moves its heroine to the first position and then keeps the remaining heroines in canonical order.",
+    "heroines": [
+      {
+        "key": "mikoto",
+        "actor_source": "草柳順子",
+        "character_source": "天ヶ崎美琴",
+        "actor": "Junko Kusayanagi",
+        "character": "Mikoto Amagasaki"
+      },
+      {
+        "key": "honami",
+        "actor_source": "観村咲子",
+        "character_source": "藤枝保奈美",
+        "actor": "Shoko Mimura",
+        "character": "Honami Fujieda"
+      },
+      {
+        "key": "chihiro",
+        "actor_source": "北都南",
+        "character_source": "橘ちひろ",
+        "actor": "Minami Hokuto",
+        "character": "Chihiro Tachibana"
+      },
+      {
+        "key": "matsuri",
+        "actor_source": "金田まひる",
+        "character_source": "渋垣茉理",
+        "actor": "Mahiru Kaneda",
+        "character": "Matsuri Shibugaki"
+      },
+      {
+        "key": "yui",
+        "actor_source": "木村あやか",
+        "character_source": "野乃原結",
+        "actor": "Ayaka Kimura",
+        "character": "Yui Nonohara"
+      },
+      {
+        "key": "kyouko",
+        "actor_source": "岩田由貴",
+        "character_source": "仁科恭子",
+        "actor": "Yuki Iwata",
+        "character": "Kyouko Nishina"
+      }
+    ],
+    "supporting": [
+      {
+        "actor_source": "高橋広樹",
+        "character_source": "広瀬弘司",
+        "actor": "Hiroki Takahashi",
+        "character": "Koji Hirose"
+      },
+      {
+        "actor_source": "大波こなみ",
+        "character_source": "秋山文緒",
+        "actor": "Konami Oonami",
+        "character": "Fumio Akiyama"
+      },
+      {
+        "actor_source": "上別府仁資",
+        "character_source": "渋垣源三",
+        "actor": "Hitoshi Bifu",
+        "character": "Genzou Shibugaki"
+      },
+      {
+        "actor_source": "片岡大二郎",
+        "character_source": "深野順一",
+        "actor": "Daijirou Kataoka",
+        "character": "Junichi Fukano"
+      },
+      {
+        "actor_source": "小鳥田麗子",
+        "character_source": "宇佐美玲",
+        "actor": "Reiko Kotorida",
+        "character": "Rei Usami"
+      },
+      {
+        "actor_source": "氷河流",
+        "character_source": "天ヶ崎祐介",
+        "actor": "Hikaru",
+        "character": "Yuusuke Amagasaki"
+      }
+    ],
+    "route_heroine_keys": {
+      "ed0101": "mikoto",
+      "ed0102": "honami",
+      "ed0103": "chihiro",
+      "ed0104": "matsuri",
+      "ed0105": "yui",
+      "ed0106": "kyouko"
+    }
+  }
+}

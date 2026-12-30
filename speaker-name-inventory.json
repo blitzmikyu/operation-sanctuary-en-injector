@@ -1,0 +1,471 @@
+{
+  "mapping": {
+    "直樹": "Naoki",
+    "茉理": "Matsuri",
+    "恭子": "Kyouko",
+    "美琴": "Mikoto",
+    "結": "Yui",
+    "保奈美": "Honami",
+    "ちひろ": "Chihiro",
+    "弘司": "Koji",
+    "玲": "Rei",
+    "英理": "Eri",
+    "文緒": "Fumio",
+    "源三": "Genzou",
+    "深野": "Fukano",
+    "祐介": "Yuusuke",
+    "店員": "Clerk",
+    "女子Ａ": "Girl A",
+    "女子Ｂ": "Girl B",
+    "女子Ｃ": "Girl C",
+    "ロータス": "Lotus",
+    "ちさと": "Chisato",
+    "一同": "Everyone",
+    "男": "Man",
+    "オヤジ": "Old Man",
+    "そいつ": "That Guy",
+    "委員Ａ": "Staffer A",
+    "美琴Ｂ": "Mikoto B",
+    "女の子": "Girl",
+    "放送委員": "Announcer",
+    "元祖美琴": "Original",
+    "理事長": "Chairwoman",
+    "直樹・祐介": "Both",
+    "？？？": "???",
+    "男Ａ": "Man A",
+    "男Ｂ": "Man B",
+    "男子Ａ": "Boy A",
+    "カプチーノ": "Cappuccino",
+    "美琴＆直樹": "Both",
+    "キャスター": "Newscaster",
+    "美琴Ｃ": "Mikoto C",
+    "美琴Ｄ": "Mikoto D",
+    "美琴Ｅ": "Mikoto E",
+    "美琴Ｆ": "Mikoto F",
+    "美琴Ｇ": "Mikoto G",
+    "美琴Ｈ": "Mikoto H",
+    "おばさん": "Woman",
+    "男子Ｂ": "Boy B",
+    "男性の声": "Male Voice",
+    "屋台の親父": "Vendor",
+    "二人": "Both",
+    "男子Ｇ": "Boy G",
+    "男子Ｈ": "Boy H",
+    "男子Ｉ": "Boy I",
+    "？？": "??",
+    "直樹＆弘司": "Both",
+    "自転車": "Bicycle",
+    "犬": "Dog",
+    "みんな": "Everyone",
+    "男子Ｃ": "Boy C",
+    "男子Ｄ": "Boy D",
+    "寿司蓮の人": "Sushiren",
+    "直樹＆茉理": "Both",
+    "直樹・茉理": "Both",
+    "男子Ｅ": "Boy E",
+    "男子Ｆ": "Boy F"
+  },
+  "speakers": [
+    {
+      "jp": "直樹",
+      "count": 9718,
+      "first_line": 7306,
+      "en": "Naoki"
+    },
+    {
+      "jp": "000",
+      "count": 8891,
+      "first_line": 402,
+      "en": "000",
+      "special": true
+    },
+    {
+      "jp": "茉理",
+      "count": 2986,
+      "first_line": 7299,
+      "en": "Matsuri"
+    },
+    {
+      "jp": "恭子",
+      "count": 2832,
+      "first_line": 11544,
+      "en": "Kyouko"
+    },
+    {
+      "jp": "美琴",
+      "count": 2608,
+      "first_line": 10947,
+      "en": "Mikoto"
+    },
+    {
+      "jp": "結",
+      "count": 2273,
+      "first_line": 8936,
+      "en": "Yui"
+    },
+    {
+      "jp": "保奈美",
+      "count": 2111,
+      "first_line": 7753,
+      "en": "Honami"
+    },
+    {
+      "jp": "ちひろ",
+      "count": 1925,
+      "first_line": 12300,
+      "en": "Chihiro"
+    },
+    {
+      "jp": "弘司",
+      "count": 825,
+      "first_line": 8139,
+      "en": "Koji"
+    },
+    {
+      "jp": "玲",
+      "count": 231,
+      "first_line": 160210,
+      "en": "Rei"
+    },
+    {
+      "jp": "英理",
+      "count": 198,
+      "first_line": 7544,
+      "en": "Eri"
+    },
+    {
+      "jp": "文緒",
+      "count": 165,
+      "first_line": 12723,
+      "en": "Fumio"
+    },
+    {
+      "jp": "源三",
+      "count": 122,
+      "first_line": 7538,
+      "en": "Genzou"
+    },
+    {
+      "jp": "深野",
+      "count": 87,
+      "first_line": 12969,
+      "en": "Fukano"
+    },
+    {
+      "jp": "？？",
+      "count": 78,
+      "first_line": 7723,
+      "en": "??"
+    },
+    {
+      "jp": "祐介",
+      "count": 43,
+      "first_line": 116395,
+      "en": "Yuusuke"
+    },
+    {
+      "jp": "店員",
+      "count": 17,
+      "first_line": 69914,
+      "en": "Clerk"
+    },
+    {
+      "jp": "女子Ｂ",
+      "count": 13,
+      "first_line": 36578,
+      "en": "Girl B"
+    },
+    {
+      "jp": "ロータス",
+      "count": 11,
+      "first_line": 42285,
+      "en": "Lotus"
+    },
+    {
+      "jp": "女子Ａ",
+      "count": 11,
+      "first_line": 36566,
+      "en": "Girl A"
+    },
+    {
+      "jp": "ちさと",
+      "count": 9,
+      "first_line": 164656,
+      "en": "Chisato"
+    },
+    {
+      "jp": "そいつ",
+      "count": 8,
+      "first_line": 254111,
+      "en": "That Guy"
+    },
+    {
+      "jp": "オヤジ",
+      "count": 8,
+      "first_line": 234941,
+      "en": "Old Man"
+    },
+    {
+      "jp": "一同",
+      "count": 8,
+      "first_line": 21769,
+      "en": "Everyone"
+    },
+    {
+      "jp": "男",
+      "count": 8,
+      "first_line": 67332,
+      "en": "Man"
+    },
+    {
+      "jp": "委員Ａ",
+      "count": 6,
+      "first_line": 49604,
+      "en": "Staffer A"
+    },
+    {
+      "jp": "美琴Ｂ",
+      "count": 6,
+      "first_line": 257115,
+      "en": "Mikoto B"
+    },
+    {
+      "jp": "元祖美琴",
+      "count": 5,
+      "first_line": 257376,
+      "en": "Original"
+    },
+    {
+      "jp": "女の子",
+      "count": 5,
+      "first_line": 7979,
+      "en": "Girl"
+    },
+    {
+      "jp": "女子Ｃ",
+      "count": 5,
+      "first_line": 243601,
+      "en": "Girl C"
+    },
+    {
+      "jp": "放送委員",
+      "count": 5,
+      "first_line": 133587,
+      "en": "Announcer"
+    },
+    {
+      "jp": "理事長",
+      "count": 4,
+      "first_line": 116685,
+      "en": "Chairwoman"
+    },
+    {
+      "jp": "男Ａ",
+      "count": 4,
+      "first_line": 235242,
+      "en": "Man A"
+    },
+    {
+      "jp": "男Ｂ",
+      "count": 4,
+      "first_line": 235248,
+      "en": "Man B"
+    },
+    {
+      "jp": "直樹・祐介",
+      "count": 4,
+      "first_line": 118113,
+      "en": "Both"
+    },
+    {
+      "jp": "？？？",
+      "count": 4,
+      "first_line": 135613,
+      "en": "???"
+    },
+    {
+      "jp": "カプチーノ",
+      "count": 3,
+      "first_line": 67393,
+      "en": "Cappuccino"
+    },
+    {
+      "jp": "キャスター",
+      "count": 3,
+      "first_line": 163362,
+      "en": "Newscaster"
+    },
+    {
+      "jp": "男子Ａ",
+      "count": 3,
+      "first_line": 44501,
+      "en": "Boy A"
+    },
+    {
+      "jp": "美琴＆直樹",
+      "count": 3,
+      "first_line": 99885,
+      "en": "Both"
+    },
+    {
+      "jp": "美琴Ｃ",
+      "count": 3,
+      "first_line": 257172,
+      "en": "Mikoto C"
+    },
+    {
+      "jp": "美琴Ｄ",
+      "count": 3,
+      "first_line": 257183,
+      "en": "Mikoto D"
+    },
+    {
+      "jp": "美琴Ｅ",
+      "count": 3,
+      "first_line": 257201,
+      "en": "Mikoto E"
+    },
+    {
+      "jp": "美琴Ｆ",
+      "count": 3,
+      "first_line": 257211,
+      "en": "Mikoto F"
+    },
+    {
+      "jp": "美琴Ｇ",
+      "count": 3,
+      "first_line": 257221,
+      "en": "Mikoto G"
+    },
+    {
+      "jp": "美琴Ｈ",
+      "count": 3,
+      "first_line": 257230,
+      "en": "Mikoto H"
+    },
+    {
+      "jp": "おばさん",
+      "count": 2,
+      "first_line": 8093,
+      "en": "Woman"
+    },
+    {
+      "jp": "二人",
+      "count": 2,
+      "first_line": 189394,
+      "en": "Both"
+    },
+    {
+      "jp": "屋台の親父",
+      "count": 2,
+      "first_line": 126061,
+      "en": "Vendor"
+    },
+    {
+      "jp": "男子Ｂ",
+      "count": 2,
+      "first_line": 44511,
+      "en": "Boy B"
+    },
+    {
+      "jp": "男子Ｇ",
+      "count": 2,
+      "first_line": 257788,
+      "en": "Boy G"
+    },
+    {
+      "jp": "男子Ｈ",
+      "count": 2,
+      "first_line": 257805,
+      "en": "Boy H"
+    },
+    {
+      "jp": "男子Ｉ",
+      "count": 2,
+      "first_line": 257822,
+      "en": "Boy I"
+    },
+    {
+      "jp": "男性の声",
+      "count": 2,
+      "first_line": 87474,
+      "en": "Male Voice"
+    },
+    {
+      "jp": "",
+      "count": 1,
+      "first_line": 894,
+      "en": "",
+      "special": true
+    },
+    {
+      "jp": "みんな",
+      "count": 1,
+      "first_line": 118803,
+      "en": "Everyone"
+    },
+    {
+      "jp": "寿司蓮の人",
+      "count": 1,
+      "first_line": 126878,
+      "en": "Sushiren"
+    },
+    {
+      "jp": "犬",
+      "count": 1,
+      "first_line": 42250,
+      "en": "Dog"
+    },
+    {
+      "jp": "男子Ｃ",
+      "count": 1,
+      "first_line": 121139,
+      "en": "Boy C"
+    },
+    {
+      "jp": "男子Ｄ",
+      "count": 1,
+      "first_line": 121145,
+      "en": "Boy D"
+    },
+    {
+      "jp": "男子Ｅ",
+      "count": 1,
+      "first_line": 201462,
+      "en": "Boy E"
+    },
+    {
+      "jp": "男子Ｆ",
+      "count": 1,
+      "first_line": 201554,
+      "en": "Boy F"
+    },
+    {
+      "jp": "直樹・茉理",
+      "count": 1,
+      "first_line": 192091,
+      "en": "Both"
+    },
+    {
+      "jp": "直樹＆弘司",
+      "count": 1,
+      "first_line": 13904,
+      "en": "Both"
+    },
+    {
+      "jp": "直樹＆茉理",
+      "count": 1,
+      "first_line": 169295,
+      "en": "Both"
+    },
+    {
+      "jp": "自転車",
+      "count": 1,
+      "first_line": 25418,
+      "en": "Bicycle"
+    }
+  ],
+  "non_special_assignments": 26404,
+  "missing": [],
+  "backlog_width_note": "ONScripter len/mid operate on bytes. The backlog displays the first 14 bytes of the bracketed speaker field, so English speaker labels are capped at 10 ASCII characters inside the two-byte corner brackets."
+}

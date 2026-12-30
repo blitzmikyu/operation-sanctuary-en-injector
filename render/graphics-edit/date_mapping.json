@@ -1,0 +1,981 @@
+{
+  "format": "operation-sanctuary-date-mapping-v1",
+  "note": "Weekdays classified by template matching against April 4-10 glyph masks; holiday and Jan 1 exceptions manually reviewed. May 15 manually confirmed Saturday.",
+  "files": {
+    "date0101": {
+      "text": "January 1 (New Year's Day)",
+      "weekday_or_suffix": "New Year's Day",
+      "kind": "special",
+      "color": "magenta",
+      "classifier_confidence_margin": 1.0
+    },
+    "date0103": {
+      "text": "January 3 (Monday)",
+      "weekday_or_suffix": "Monday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0706
+    },
+    "date0108": {
+      "text": "January 8 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1164
+    },
+    "date0131": {
+      "text": "January 31 (Monday)",
+      "weekday_or_suffix": "Monday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0699
+    },
+    "date0201": {
+      "text": "February 1 (Tuesday)",
+      "weekday_or_suffix": "Tuesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1038
+    },
+    "date0202": {
+      "text": "February 2 (Wednesday)",
+      "weekday_or_suffix": "Wednesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0592
+    },
+    "date0214": {
+      "text": "February 14 (Monday)",
+      "weekday_or_suffix": "Monday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0635
+    },
+    "date0303": {
+      "text": "March 3 (Thursday)",
+      "weekday_or_suffix": "Thursday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0534
+    },
+    "date0313": {
+      "text": "March 13 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.0602
+    },
+    "date0404": {
+      "text": "April 4 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.0711
+    },
+    "date0405": {
+      "text": "April 5 (Monday)",
+      "weekday_or_suffix": "Monday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0711
+    },
+    "date0406": {
+      "text": "April 6 (Tuesday)",
+      "weekday_or_suffix": "Tuesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1245
+    },
+    "date0407": {
+      "text": "April 7 (Wednesday)",
+      "weekday_or_suffix": "Wednesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0652
+    },
+    "date0408": {
+      "text": "April 8 (Thursday)",
+      "weekday_or_suffix": "Thursday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0652
+    },
+    "date0409": {
+      "text": "April 9 (Friday)",
+      "weekday_or_suffix": "Friday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0949
+    },
+    "date0410": {
+      "text": "April 10 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1245
+    },
+    "date0411": {
+      "text": "April 11 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.0689
+    },
+    "date0412": {
+      "text": "April 12 (Monday)",
+      "weekday_or_suffix": "Monday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0629
+    },
+    "date0413": {
+      "text": "April 13 (Tuesday)",
+      "weekday_or_suffix": "Tuesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.104
+    },
+    "date0414": {
+      "text": "April 14 (Wednesday)",
+      "weekday_or_suffix": "Wednesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.065
+    },
+    "date0415": {
+      "text": "April 15 (Thursday)",
+      "weekday_or_suffix": "Thursday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0604
+    },
+    "date0416": {
+      "text": "April 16 (Friday)",
+      "weekday_or_suffix": "Friday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0784
+    },
+    "date0417": {
+      "text": "April 17 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1122
+    },
+    "date0418": {
+      "text": "April 18 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.0694
+    },
+    "date0419": {
+      "text": "April 19 (Monday)",
+      "weekday_or_suffix": "Monday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0624
+    },
+    "date0420": {
+      "text": "April 20 (Tuesday)",
+      "weekday_or_suffix": "Tuesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.104
+    },
+    "date0421": {
+      "text": "April 21 (Wednesday)",
+      "weekday_or_suffix": "Wednesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0477
+    },
+    "date0422": {
+      "text": "April 22 (Thursday)",
+      "weekday_or_suffix": "Thursday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0625
+    },
+    "date0423": {
+      "text": "April 23 (Friday)",
+      "weekday_or_suffix": "Friday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0883
+    },
+    "date0424": {
+      "text": "April 24 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1073
+    },
+    "date0425": {
+      "text": "April 25 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.0644
+    },
+    "date0426": {
+      "text": "April 26 (Monday)",
+      "weekday_or_suffix": "Monday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0652
+    },
+    "date0427": {
+      "text": "April 27 (Tuesday)",
+      "weekday_or_suffix": "Tuesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.123
+    },
+    "date0428": {
+      "text": "April 28 (Wednesday)",
+      "weekday_or_suffix": "Wednesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0616
+    },
+    "date0429": {
+      "text": "April 29 (Holiday)",
+      "weekday_or_suffix": "Holiday",
+      "kind": "holiday",
+      "color": "magenta",
+      "classifier_confidence_margin": 1.0
+    },
+    "date0430": {
+      "text": "April 30 (Friday)",
+      "weekday_or_suffix": "Friday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0897
+    },
+    "date0501": {
+      "text": "May 1 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1234
+    },
+    "date0502": {
+      "text": "May 2 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.0607
+    },
+    "date0503": {
+      "text": "May 3 (Holiday)",
+      "weekday_or_suffix": "Holiday",
+      "kind": "holiday",
+      "color": "magenta",
+      "classifier_confidence_margin": 1.0
+    },
+    "date0504": {
+      "text": "May 4 (Holiday)",
+      "weekday_or_suffix": "Holiday",
+      "kind": "holiday",
+      "color": "magenta",
+      "classifier_confidence_margin": 1.0
+    },
+    "date0505": {
+      "text": "May 5 (Holiday)",
+      "weekday_or_suffix": "Holiday",
+      "kind": "holiday",
+      "color": "magenta",
+      "classifier_confidence_margin": 1.0
+    },
+    "date0506": {
+      "text": "May 6 (Thursday)",
+      "weekday_or_suffix": "Thursday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.06
+    },
+    "date0507": {
+      "text": "May 7 (Friday)",
+      "weekday_or_suffix": "Friday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0733
+    },
+    "date0508": {
+      "text": "May 8 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.107
+    },
+    "date0509": {
+      "text": "May 9 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.0651
+    },
+    "date0512": {
+      "text": "May 12 (Wednesday)",
+      "weekday_or_suffix": "Wednesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.052
+    },
+    "date0513": {
+      "text": "May 13 (Thursday)",
+      "weekday_or_suffix": "Thursday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0518
+    },
+    "date0515": {
+      "text": "May 15 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0281
+    },
+    "date0517": {
+      "text": "May 17 (Monday)",
+      "weekday_or_suffix": "Monday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0705
+    },
+    "date0518": {
+      "text": "May 18 (Tuesday)",
+      "weekday_or_suffix": "Tuesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1071
+    },
+    "date0522": {
+      "text": "May 22 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1066
+    },
+    "date0523": {
+      "text": "May 23 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.0703
+    },
+    "date0529": {
+      "text": "May 29 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1229
+    },
+    "date0601": {
+      "text": "June 1 (Tuesday)",
+      "weekday_or_suffix": "Tuesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1139
+    },
+    "date0603": {
+      "text": "June 3 (Thursday)",
+      "weekday_or_suffix": "Thursday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0649
+    },
+    "date0605": {
+      "text": "June 5 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1155
+    },
+    "date0606": {
+      "text": "June 6 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.0706
+    },
+    "date0607": {
+      "text": "June 7 (Monday)",
+      "weekday_or_suffix": "Monday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0629
+    },
+    "date0611": {
+      "text": "June 11 (Friday)",
+      "weekday_or_suffix": "Friday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0946
+    },
+    "date0614": {
+      "text": "June 14 (Monday)",
+      "weekday_or_suffix": "Monday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0612
+    },
+    "date0617": {
+      "text": "June 17 (Thursday)",
+      "weekday_or_suffix": "Thursday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0591
+    },
+    "date0625": {
+      "text": "June 25 (Friday)",
+      "weekday_or_suffix": "Friday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0905
+    },
+    "date0626": {
+      "text": "June 26 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1232
+    },
+    "date0627": {
+      "text": "June 27 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.0675
+    },
+    "date0628": {
+      "text": "June 28 (Monday)",
+      "weekday_or_suffix": "Monday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.07
+    },
+    "date0630": {
+      "text": "June 30 (Wednesday)",
+      "weekday_or_suffix": "Wednesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0591
+    },
+    "date0702": {
+      "text": "July 2 (Friday)",
+      "weekday_or_suffix": "Friday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0721
+    },
+    "date0704": {
+      "text": "July 4 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.0618
+    },
+    "date0705": {
+      "text": "July 5 (Monday)",
+      "weekday_or_suffix": "Monday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0658
+    },
+    "date0707": {
+      "text": "July 7 (Wednesday)",
+      "weekday_or_suffix": "Wednesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0505
+    },
+    "date0710": {
+      "text": "July 10 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1058
+    },
+    "date0711": {
+      "text": "July 11 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.0608
+    },
+    "date0712": {
+      "text": "July 12 (Monday)",
+      "weekday_or_suffix": "Monday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0706
+    },
+    "date0714": {
+      "text": "July 14 (Wednesday)",
+      "weekday_or_suffix": "Wednesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0584
+    },
+    "date0715": {
+      "text": "July 15 (Thursday)",
+      "weekday_or_suffix": "Thursday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0625
+    },
+    "date0717": {
+      "text": "July 17 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1229
+    },
+    "date0718": {
+      "text": "July 18 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.0606
+    },
+    "date0720": {
+      "text": "July 20 (Tuesday)",
+      "weekday_or_suffix": "Tuesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1134
+    },
+    "date0721": {
+      "text": "July 21 (Wednesday)",
+      "weekday_or_suffix": "Wednesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0598
+    },
+    "date0722": {
+      "text": "July 22 (Thursday)",
+      "weekday_or_suffix": "Thursday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0581
+    },
+    "date0726": {
+      "text": "July 26 (Monday)",
+      "weekday_or_suffix": "Monday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0594
+    },
+    "date0728": {
+      "text": "July 28 (Wednesday)",
+      "weekday_or_suffix": "Wednesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0599
+    },
+    "date0730": {
+      "text": "July 30 (Friday)",
+      "weekday_or_suffix": "Friday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0941
+    },
+    "date0803": {
+      "text": "August 3 (Tuesday)",
+      "weekday_or_suffix": "Tuesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1224
+    },
+    "date0804": {
+      "text": "August 4 (Wednesday)",
+      "weekday_or_suffix": "Wednesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0512
+    },
+    "date0806": {
+      "text": "August 6 (Friday)",
+      "weekday_or_suffix": "Friday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0945
+    },
+    "date0807": {
+      "text": "August 7 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1081
+    },
+    "date0809": {
+      "text": "August 9 (Monday)",
+      "weekday_or_suffix": "Monday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.071
+    },
+    "date0812": {
+      "text": "August 12 (Thursday)",
+      "weekday_or_suffix": "Thursday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0607
+    },
+    "date0814": {
+      "text": "August 14 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1072
+    },
+    "date0817": {
+      "text": "August 17 (Tuesday)",
+      "weekday_or_suffix": "Tuesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1104
+    },
+    "date0818": {
+      "text": "August 18 (Wednesday)",
+      "weekday_or_suffix": "Wednesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0575
+    },
+    "date0822": {
+      "text": "August 22 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.0639
+    },
+    "date0823": {
+      "text": "August 23 (Monday)",
+      "weekday_or_suffix": "Monday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0678
+    },
+    "date0825": {
+      "text": "August 25 (Wednesday)",
+      "weekday_or_suffix": "Wednesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0467
+    },
+    "date0826": {
+      "text": "August 26 (Thursday)",
+      "weekday_or_suffix": "Thursday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0507
+    },
+    "date0828": {
+      "text": "August 28 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1229
+    },
+    "date0829": {
+      "text": "August 29 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.071
+    },
+    "date0830": {
+      "text": "August 30 (Monday)",
+      "weekday_or_suffix": "Monday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0677
+    },
+    "date0831": {
+      "text": "August 31 (Tuesday)",
+      "weekday_or_suffix": "Tuesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1207
+    },
+    "date0901": {
+      "text": "September 1 (Wednesday)",
+      "weekday_or_suffix": "Wednesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0574
+    },
+    "date0903": {
+      "text": "September 3 (Friday)",
+      "weekday_or_suffix": "Friday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0869
+    },
+    "date0904": {
+      "text": "September 4 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1071
+    },
+    "date0905": {
+      "text": "September 5 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.0651
+    },
+    "date0909": {
+      "text": "September 9 (Thursday)",
+      "weekday_or_suffix": "Thursday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0496
+    },
+    "date0910": {
+      "text": "September 10 (Friday)",
+      "weekday_or_suffix": "Friday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0742
+    },
+    "date0911": {
+      "text": "September 11 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1058
+    },
+    "date0912": {
+      "text": "September 12 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.0709
+    },
+    "date0917": {
+      "text": "September 17 (Friday)",
+      "weekday_or_suffix": "Friday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0936
+    },
+    "date0919": {
+      "text": "September 19 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.0631
+    },
+    "date0922": {
+      "text": "September 22 (Wednesday)",
+      "weekday_or_suffix": "Wednesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0507
+    },
+    "date0923": {
+      "text": "September 23 (Holiday)",
+      "weekday_or_suffix": "Holiday",
+      "kind": "holiday",
+      "color": "magenta",
+      "classifier_confidence_margin": 1.0
+    },
+    "date0924": {
+      "text": "September 24 (Friday)",
+      "weekday_or_suffix": "Friday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0724
+    },
+    "date0925": {
+      "text": "September 25 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1141
+    },
+    "date0926": {
+      "text": "September 26 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.0617
+    },
+    "date0927": {
+      "text": "September 27 (Monday)",
+      "weekday_or_suffix": "Monday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0693
+    },
+    "date0928": {
+      "text": "September 28 (Tuesday)",
+      "weekday_or_suffix": "Tuesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1134
+    },
+    "date0929": {
+      "text": "September 29 (Wednesday)",
+      "weekday_or_suffix": "Wednesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.056
+    },
+    "date0930": {
+      "text": "September 30 (Thursday)",
+      "weekday_or_suffix": "Thursday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.049
+    },
+    "date1001": {
+      "text": "October 1 (Friday)",
+      "weekday_or_suffix": "Friday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0796
+    },
+    "date1002": {
+      "text": "October 2 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1192
+    },
+    "date1004": {
+      "text": "October 4 (Monday)",
+      "weekday_or_suffix": "Monday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0635
+    },
+    "date1007": {
+      "text": "October 7 (Thursday)",
+      "weekday_or_suffix": "Thursday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0496
+    },
+    "date1008": {
+      "text": "October 8 (Friday)",
+      "weekday_or_suffix": "Friday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0794
+    },
+    "date1009": {
+      "text": "October 9 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1186
+    },
+    "date1010": {
+      "text": "October 10 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.0689
+    },
+    "date1012": {
+      "text": "October 12 (Tuesday)",
+      "weekday_or_suffix": "Tuesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1027
+    },
+    "date1016": {
+      "text": "October 16 (Saturday)",
+      "weekday_or_suffix": "Saturday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1149
+    },
+    "date1018": {
+      "text": "October 18 (Monday)",
+      "weekday_or_suffix": "Monday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0652
+    },
+    "date1019": {
+      "text": "October 19 (Tuesday)",
+      "weekday_or_suffix": "Tuesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1197
+    },
+    "date1024": {
+      "text": "October 24 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.07
+    },
+    "date1031": {
+      "text": "October 31 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.066
+    },
+    "date1102": {
+      "text": "November 2 (Tuesday)",
+      "weekday_or_suffix": "Tuesday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.1056
+    },
+    "date1107": {
+      "text": "November 7 (Sunday)",
+      "weekday_or_suffix": "Sunday",
+      "kind": "weekday",
+      "color": "magenta",
+      "classifier_confidence_margin": 0.0608
+    },
+    "date1125": {
+      "text": "November 25 (Thursday)",
+      "weekday_or_suffix": "Thursday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0538
+    },
+    "date1126": {
+      "text": "November 26 (Friday)",
+      "weekday_or_suffix": "Friday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0913
+    },
+    "date1224": {
+      "text": "December 24 (Friday)",
+      "weekday_or_suffix": "Friday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0871
+    },
+    "date1231": {
+      "text": "December 31 (Friday)",
+      "weekday_or_suffix": "Friday",
+      "kind": "weekday",
+      "color": "cyan",
+      "classifier_confidence_margin": 0.0748
+    }
+  },
+  "review_flags": [
+    {
+      "file": "date0515",
+      "best": "sat",
+      "score": 0.1565266106442577,
+      "second": "thu",
+      "second_score": 0.18459383753501402
+    }
+  ]
+}

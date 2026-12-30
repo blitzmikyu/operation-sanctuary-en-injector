@@ -1,0 +1,25 @@
+{
+  "format": "operation-sanctuary-chibi-art-translation-v1",
+  "source_evidence": "Transcribed visually from the ARC8 c*.jpg dual-cell chibi gallery artwork on 2026-12-17. Sound-effect renderings follow the Operation Sanctuary script/style locks where an established precedent exists.",
+  "localized_files": {
+    "c01a.jpg": {"source_text": "repeated ド", "replacement_text": "RUMBLE", "basis": "established script rendering of repeated ド as Rumble-rumble"},
+    "c01b.jpg": {"source_text": "repeated ド", "replacement_text": "RUMBLE", "basis": "established script rendering of repeated ド as Rumble-rumble"},
+    "c02.jpg": {"source_text": "ぽわん", "replacement_text": "ZONED", "basis": "contextual spaced-out/dazed classroom artwork; no exact script occurrence"},
+    "c03.jpg": {"source_text": "あばーん", "replacement_text": "BWAAH!", "basis": "comedic cry/impact sound in the artwork; no exact script occurrence"},
+    "c11.jpg": {"source_text": "ぷにゅぷにゅ", "replacement_text": "SQUISH", "basis": "standard squishing sound-effect rendering, matching ed0103_05"},
+    "c12a.jpg": {"source_text": "るんるん", "replacement_text": "LA-LA", "basis": "script explicitly renders るんるん as la-la-la in the walking-on-air joke"},
+    "c12b.jpg": {"source_text": "るんるん", "replacement_text": "LA-LA", "basis": "script explicitly renders るんるん as la-la-la in the walking-on-air joke"},
+    "c14a.jpg": {"source_text": "ぷっぷー", "replacement_text": "BEEP / BEEP!", "basis": "established script rendering of ぷっぷー as Beep-beep"},
+    "c14b.jpg": {"source_text": "ぷっぷー", "replacement_text": "BEEP / BEEP!", "basis": "established script rendering of ぷっぷー as Beep-beep"},
+    "c15.jpg": {"source_text": "ぺったん repeated twice", "replacement_text": "PAT-PAT", "basis": "patting/sticking sound in the bandage artwork"},
+    "c17a.jpg": {"source_text": "ごくごく", "replacement_text": "GULP!", "basis": "established script rendering of ごくごく as Gulp, gulp"},
+    "c17b.jpg": {"source_text": "ガーン", "replacement_text": "GAAH!", "basis": "phonetic/comedic rendering of the shock-impact sound; no exact script occurrence"}
+  },
+  "no_text_or_pure_art": [
+    "c04.jpg", "c05.jpg", "c06.jpg", "c07.jpg", "c08.jpg", "c09.jpg", "c13.jpg", "c16.jpg", "c18.jpg", "c19.jpg", "c51.jpg", "c52.jpg", "c53.jpg"
+  ],
+  "notes": [
+    "The c*.jpg files are 800x300 dual-cell images used through :c/2,0,3; the same localized sound-effect layout is rendered into both 400x300 cells.",
+    "Small motion lines, sweat drops, musical notes, impact stars, numeric clothing marks, and blank book/sign lines are artwork rather than Japanese text and are intentionally retained."
+  ]
+}
